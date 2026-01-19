@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#030712" />
+    
+    <!-- Performance: Preconnect to external domains -->
+    <link rel="preconnect" href="https://esm.sh" />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Remini | Free AI Photo Enhancer & Upscaler</title>
+    <meta name="title" content="Remini | Free AI Photo Enhancer & Upscaler">
+    <meta name="description" content="Professional AI Photo Enhancer. Unblur images, restore old photos, and upscale to 4K instantly with Remini. Free, secure, and high-quality results using advanced AI." />
+    <meta name="keywords" content="AI photo enhancer, restore old photos, unblur image, face enhancement, 4k upscaler, fix blurry photos, image cleaner, free online photo enhancer, ai image editor, night mode photo fix" />
+    <meta name="author" content="Remini AI">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://remini-x.web.app/">
+    <meta property="og:title" content="Remini | Free AI Photo Enhancer & Upscaler">
+    <meta property="og:description" content="Professional AI Photo Enhancer. Unblur images, restore old photos, and upscale to 4K instantly with Remini.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1633511090164-b43840ea1607?q=80&w=1200&auto=format&fit=crop">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://remini-x.web.app/">
+    <meta property="twitter:title" content="Remini | Free AI Photo Enhancer & Upscaler">
+    <meta property="twitter:description" content="Professional AI Photo Enhancer. Unblur images, restore old photos, and upscale to 4K instantly with Remini.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1633511090164-b43840ea1607?q=80&w=1200&auto=format&fit=crop">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L12 3Z'/></svg>" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#f5f3ff',
+                100: '#ede9fe',
+                200: '#ddd6fe',
+                300: '#c4b5fd',
+                400: '#a78bfa',
+                500: '#8b5cf6',
+                600: '#7c3aed',
+                700: '#6d28d9',
+                800: '#5b21b6',
+                900: '#4c1d95',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for sleeker look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1f2937; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4b5563; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6b7280; 
+      }
+      .clip-image {
+        clip-path: inset(0 var(--clip-pos) 0 0);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.1/",
+    "react": "https://esm.sh/react@^19.2.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.560.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-950 text-white antialiased h-screen overflow-hidden">
+    <div id="root" class="h-full"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
